@@ -18,6 +18,7 @@ jobs:
       contents: read
     uses: abhi1693/actions/.github/workflows/python-ci.yml@v1
     with:
+      enable-cache: true
       python-version: "3.12"
       sync-command: uv sync --all-packages --locked
       lint-command: uv run ruff check . && uv run mypy
